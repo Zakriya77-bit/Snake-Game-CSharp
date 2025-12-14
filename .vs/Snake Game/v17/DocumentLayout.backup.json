@@ -1,0 +1,102 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\all\\Snake Game\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6462E6AB-13D3-4E40-B552-39840912CB85}|Snake Game\\Snake Game.csproj|d:\\all\\snake game\\snake game\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6462E6AB-13D3-4E40-B552-39840912CB85}|Snake Game\\Snake Game.csproj|solutionrelative:snake game\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6462E6AB-13D3-4E40-B552-39840912CB85}|Snake Game\\Snake Game.csproj|D:\\all\\Snake Game\\snake game\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6462E6AB-13D3-4E40-B552-39840912CB85}|Snake Game\\Snake Game.csproj|solutionrelative:snake game\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6462E6AB-13D3-4E40-B552-39840912CB85}|Snake Game\\Snake Game.csproj|D:\\all\\Snake Game\\snake game\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6462E6AB-13D3-4E40-B552-39840912CB85}|Snake Game\\Snake Game.csproj|solutionrelative:snake game\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6462E6AB-13D3-4E40-B552-39840912CB85}|Snake Game\\Snake Game.csproj|D:\\all\\Snake Game\\snake game\\circle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6462E6AB-13D3-4E40-B552-39840912CB85}|Snake Game\\Snake Game.csproj|solutionrelative:snake game\\circle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6462E6AB-13D3-4E40-B552-39840912CB85}|Snake Game\\Snake Game.csproj|D:\\all\\Snake Game\\snake game\\settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6462E6AB-13D3-4E40-B552-39840912CB85}|Snake Game\\Snake Game.csproj|solutionrelative:snake game\\settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "D:\\all\\Snake Game\\Snake Game\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Snake Game\\Form1.Designer.cs",
+              "ToolTip": "D:\\all\\Snake Game\\Snake Game\\Form1.Designer.cs",
+              "RelativeToolTip": "Snake Game\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T19:14:28.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\all\\Snake Game\\Snake Game\\Form1.cs",
+              "RelativeDocumentMoniker": "Snake Game\\Form1.cs",
+              "ToolTip": "D:\\all\\Snake Game\\Snake Game\\Form1.cs",
+              "RelativeToolTip": "Snake Game\\Form1.cs",
+              "ViewState": "AgIAALAAAAAAG2ZmZmb2v8kAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T18:21:27.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Settings.cs",
+              "DocumentMoniker": "D:\\all\\Snake Game\\Snake Game\\Settings.cs",
+              "RelativeDocumentMoniker": "Snake Game\\Settings.cs",
+              "ToolTip": "D:\\all\\Snake Game\\Snake Game\\Settings.cs",
+              "RelativeToolTip": "Snake Game\\Settings.cs",
+              "ViewState": "AgIAAA8AAABgMzMzMzM2wBMAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T18:12:54.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Circle.cs",
+              "DocumentMoniker": "D:\\all\\Snake Game\\Snake Game\\Circle.cs",
+              "RelativeDocumentMoniker": "Snake Game\\Circle.cs",
+              "ToolTip": "D:\\all\\Snake Game\\Snake Game\\Circle.cs",
+              "RelativeToolTip": "Snake Game\\Circle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T18:12:34.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\all\\Snake Game\\Snake Game\\Form1.cs",
+              "RelativeDocumentMoniker": "Snake Game\\Form1.cs",
+              "ToolTip": "D:\\all\\Snake Game\\Snake Game\\Form1.cs [Design]",
+              "RelativeToolTip": "Snake Game\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T17:50:06.479Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
